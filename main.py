@@ -4,3 +4,7 @@ def say_hello():
 
 if __name__ == "__main__":
     say_hello()
+
+
+def greet_white():
+    print("hello white")
